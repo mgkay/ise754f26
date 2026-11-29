@@ -5362,7 +5362,7 @@ Figure 6: The integrated objective for the corridor, contoured over the two mil
 </section>
 <section id="ala-procedure" class="level2">
 <h2 class="anchored" data-anchor-id="ala-procedure">6. ALA procedure</h2>
-<p>Given initial NF locations, ALA local improvement procedure finds optimal EF allocations and then finds optimal NF locations for these allocations, continuing to alternate until no further EF allocation changes are made. Introduced by Cooper in 1963, ALA is still the best heuristic for the LA problem. Since the ALA procedure finds only a local optima, the procedure should be applied multiple times using different initial NF locations, keeping the best solution found as the final solution. This type of repeated application of a local improvement procedure is termed a <strong>multistart metaheuristic</strong>.</p>
+<p>Given initial NF locations, ALA local improvement procedure finds optimal EF allocations and then finds optimal NF locations for these allocations, continuing to alternate until no further EF allocation changes are made. Introduced by Cooper in 1964,<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> ALA is still the best heuristic for the LA problem. Since the ALA procedure finds only a local optimum, the procedure should be applied multiple times using different initial NF locations, keeping the best solution found as the final solution. This type of repeated application of a local improvement procedure is termed a <strong>multistart metaheuristic</strong>.</p>
 <div class="model-formulation" data-mdl-for="mdl-la" data-mdl-name="Alternating location–allocation algorithm" id="rung-mdl-la-alternating-location-allocation-algorithm"><div class="model-rung-label">Model 3 formulation: Alternating location–allocation algorithm</div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb25"><pre class="sourceCode numberSource pseudocode number-lines code-with-copy"><code class="sourceCode"><span id="cb25-1"><a href="#cb25-1"></a>algorithm ala;</span>
 <span id="cb25-2"><a href="#cb25-2"></a>{ input:  starting locations X, weights w, demand points P         }</span>
@@ -5725,7 +5725,7 @@ Figure 7: The two service centers and the cities each one serves. Charlotte tak
 <div id="tbl-retail" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[16,28,28,28]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-retail-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table 4: Best Retail Warehouse Locations.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a>
+Table 4: Best Retail Warehouse Locations.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a>
 </figcaption>
 <div aria-describedby="tbl-retail-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -6004,7 +6004,8 @@ Figure 8: Nine warehouses over the three-digit ZCTA population centroids, with 
 <div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes"><h2 class="anchored quarto-appendix-heading">Endnotes</h2>
 
 <ol>
-<li id="fn1"><p>Table is adapted from <em>Inbound Logistics</em>, Oct. 2004, p. 50.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn1"><p>L. Cooper, “Heuristic Methods for Location–Allocation Problems,” <em>SIAM Review</em> 6, no. 1 (1964): 37–53, p. 46, where it is the “alternate location and allocation algorithm,” <a href="https://doi.org/10.1137/1006005" class="uri">https://doi.org/10.1137/1006005</a>.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Table is adapted from <em>Inbound Logistics</em>, Oct. 2004, p. 50.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 </ol>
 </section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
