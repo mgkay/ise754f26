@@ -149,24 +149,24 @@ fig
 # Code block 1: the bottom-up TL cost per mile in 2004
 defl = 100/132                     # PPI TL 2004 / PPI TL 2018
 
-prime, over, infl = 0.0475, 0.0200, 0.0270
+prime, over, infl = 0.0475, 0.0200, 0.0244
 nom = prime + over                 # nominal interest rate
 i   = nom - infl                   # real rate, the cost of capital
 
 N     = 754_000/103_945            # avg mi to replacement / mi per yr
-IV    = 175_000*defl               # new tractor-trailer, deflated to 2004
+IV    = 175_000*(100/129.8)        # new truck, Nov 2014, to 2004
 svpct = 0.20
 SV    = svpct*IV
 IVeff = IV - SV*(1 + i)^(-N)
 K     = IVeff * (i / (1 - (1 + i)^(-N)))
 
 mi   = 103_945                     # mi/yr
-mpg  = 4.5                         # mi/gal
-gal  = 1.78                        # $/gal
+mpg  = 5.8                         # mi/gal, fully loaded
+gal  = 1.810                       # $/gal, 2004 average
 fpm  = gal/mpg                     # $/mi
 fuel = fpm * mi                    # $/yr
-tri  = 0.34 * 2.18 * mi * defl     # $0.34/mi in 1988, up then back
-wage = defl * 45_330/(1 - 0.30)    # mean wage, grossed up for benefits
+tri  = 0.364 * 2.18 * mi * defl    # $0.364/mi in 1988, up then back
+wage = 45_330*(100/124.0)/(1 - 0.30) # May 2017, to 2004, + benefits
 OC   = fuel + tri + wage
 cpm  = (OC + K)/mi                 # $/mi, what the table reports
 
