@@ -38,7 +38,7 @@ mcd_annual = mcd_q * mcd_f
 mcd_daily = mcd_annual / 365
 mcd_perstore = mcd_H * 60 * mcd_r
 mcd_stores = mcd_daily / mcd_perstore
-mcd_actual = 14_267                 # actual U.S. count, 2013 (Statista)
+mcd_actual = 14_278                 # actual U.S. count, end of 2013 (McDonald's 2013 Form 10-K, p. 19)
 mcd_pctbelow = 100 * (mcd_stores - mcd_actual) / mcd_stores
 mcd_dir = mcd_actual < mcd_stores ? "below" : "above"
 
